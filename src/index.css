@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Melhoria de legibilidade e foco */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco acessível para navegação por teclado */
+:focus-visible {
+  outline: 3px solid #E89F9F;
+  outline-offset: 2px;
+}
